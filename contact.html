@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - WanderLust</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    
+    <nav>
+        <div class="container">
+            <h2>WanderLust Travel</h2>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="packages.html">Packages</a>
+                <a href="booking.html">Book Now</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="header-section">
+        <h1>Contact Us</h1>
+        <p>Get in touch with our travel experts</p>
+    </section>
+
+    <section class="content-section" style="background: white;">
+        <div class="container" style="max-width: 800px; text-align: center;">
+            <h2 style="color: #2c5aa0; margin-bottom: 30px;">About WanderLust Travel</h2>
+            <p style="font-size: 1.1rem; line-height: 1.6; color: #555; margin-bottom: 20px;">
+                WanderLust Travel Agency has been helping travelers explore the world since 2015. 
+                We specialize in creating unforgettable travel experiences with personalized service 
+                and expert guidance.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container" style="max-width: 1000px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            
+            <div class="form-container" style="margin: 0;">
+                <h2 style="color: #2c5aa0; margin-bottom: 30px;">Get In Touch</h2>
+                <div style="margin-bottom: 25px;">
+                    <h3 style="color: #2c5aa0; margin-bottom: 10px;">Office Address</h3>
+                    <p style="color: #555; line-height: 1.6; margin: 0;">City Palace Road<br>Udaipur<br>313001</p>
+                </div>
+                <div style="margin-bottom: 25px;">
+                    <h3 style="color: #2c5aa0; margin-bottom: 10px;">Contact Details</h3>
+                    <p style="color: #555; line-height: 1.6; margin: 0;">Phone: +91 7568901235<br>Email: info@wanderlusttravel.com</p>
+                </div>
+            </div>
+
+            <div class="form-container" style="margin: 0;">
+                <h2 style="color: #2c5aa0; margin-bottom: 30px;">Send Message</h2>
+                <form onsubmit="alert('Thank you for your message!'); return false;">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 WanderLust Travel Agency. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
